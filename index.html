@@ -98,6 +98,41 @@
                             <div class="herosection-layout-paragraph text-center">
                                 Get A Free Career Counselling Session
                             </div>
+
+                            <!-- Lead Form (Google Sheets) -->
+                            <form id="registrationForm" class="mt-3">
+                                <input type="hidden" id="pageUrl" name="pageUrl" value="">
+
+                                <div class="mb-2">
+                                    <input type="text" id="name" name="name" class="form-control"
+                                        placeholder="Name" required>
+                                </div>
+
+                                <div class="mb-2">
+                                    <input type="email" id="email" name="email" class="form-control"
+                                        placeholder="Email" required>
+                                </div>
+
+                                <div class="mb-2">
+                                    <input type="tel" id="phone" name="phone" class="form-control"
+                                        placeholder="Phone Number" required>
+                                </div>
+
+                                <div class="mb-2">
+                                    <select id="specialization" name="specialization" class="form-select" required>
+                                        <option value="">Specialization</option>
+                                        <option value="Bachelor's">Bachelor's</option>
+                                        <option value="Master's">Master's</option>
+                                        <option value="Doctorate">Doctorate</option>
+                                    </select>
+                                </div>
+
+                                <button type="submit" class="btn requestcounselling w-100" id="submitBtn">
+                                    Submit
+                                </button>
+
+                                <div id="message" class="mt-2" style="display:none;font-size:14px;"></div>
+                            </form>
                         </div>
                     </div>
                 </div>
@@ -614,7 +649,77 @@ to me, they even send me a personal message.
             }
         });
     });
+</script>
 
+<!-- Google Sheets Lead Form Script (same pattern as pgdm.html) -->
+<script>
+    const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyQIj8Y2sm1BmmuUKcl6mxGuzdjL98qWwW8TA12owjRKglPzUFG7aMNBCO6WPxazUcl/exec';
+    const REDIRECT_URL = '/thank-you.html';
+
+    // Capture page URL when DOM is ready
+    window.addEventListener('DOMContentLoaded', function () {
+        const urlInput = document.getElementById('pageUrl');
+        if (urlInput) {
+            const currentUrl = window.location.href || '';
+            urlInput.value = currentUrl;
+        }
+    });
+
+    const registrationForm = document.getElementById('registrationForm');
+    if (registrationForm) {
+        registrationForm.addEventListener('submit', async function (e) {
+            e.preventDefault();
+
+            const submitBtn = document.getElementById('submitBtn');
+            const messageDiv = document.getElementById('message');
+
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Submitting...';
+            }
+            if (messageDiv) {
+                messageDiv.style.display = 'none';
+                messageDiv.textContent = '';
+            }
+
+            const formData = new FormData(this);
+            const urlFromInput = formData.get('pageUrl');
+            const currentUrl = urlFromInput || window.location.href || 'URL not available';
+
+            const data = {
+                name: formData.get('name') || '',
+                email: formData.get('email') || '',
+                phone: formData.get('phone') || '',
+                specialization: formData.get('specialization') || '',
+                url: String(currentUrl).trim(),
+                timestamp: new Date().toLocaleString()
+            };
+
+            try {
+                await fetch(GOOGLE_SCRIPT_URL, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data)
+                });
+
+                window.location.href = REDIRECT_URL;
+            } catch (error) {
+                console.error('Error submitting form:', error);
+                if (messageDiv) {
+                    messageDiv.style.display = 'block';
+                    messageDiv.style.color = '#C11513';
+                    messageDiv.textContent = 'Error submitting form. Please try again.';
+                }
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Submit';
+                }
+            }
+        });
+    }
 </script>
 
 </html>

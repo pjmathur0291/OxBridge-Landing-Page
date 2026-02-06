@@ -126,7 +126,7 @@ line-height: 26px;
 font-style: normal;
 font-weight: 600;
 line-height: normal;
-padding-bottom: 50px;
+
 }
 .herosection-layouts-row{
  width: 95%;  
@@ -559,4 +559,12 @@ line-height: 16px;
 letter-spacing: 2.5px;
 text-transform: uppercase;
 padding: 20px 0px;
+}
+
+.form-control{
+    padding: 15px !important;
+    margin-bottom: 10px !important;
+}
+select#specialization{
+    padding: 15px !important;
 }
