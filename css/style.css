@@ -1,0 +1,562 @@
+/* Regular */
+@font-face {
+  font-family: 'SegoeUI regular';
+  src: url('../fonts/Segoe UI.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Bold */
+@font-face {
+  font-family: 'SegoeUI bold';
+  src: url('../fonts/Segoe UI Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Italic */
+@font-face {
+  font-family: 'SegoeUI italic';
+  src: url('../fonts/Segoe UI Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+}
+
+/* Bold Italic */
+@font-face {
+  font-family: 'SegoeUI bold italic';
+  src: url('../fonts/Segoe UI Bold Italic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+}
+
+a{
+    color: initial;
+    text-decoration: none;
+}
+
+.headerlayouts {
+    padding: 5px 0px;
+    border-bottom: 1px solid #F3F4F6;
+    background: rgba(0, 40, 86, 0.95);
+}
+.headerlayout-logo a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.headerlayout-logo h2{
+color: #FFF;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 20px;
+font-style: normal;
+font-weight: 600;
+line-height: 28px;
+text-transform: uppercase;
+}
+
+.talkAdmissionbtn {
+border-radius: 30px;
+border: 1px solid #E5E7EB;
+padding: 12px 20px;
+color: #FFF;
+text-align: center;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: 15px; 
+letter-spacing: 1px;
+text-transform: uppercase;
+}
+.talkAdmissionbtn:hover{
+    border: 1px solid #F3F4F6;
+    background: rgba(0, 40, 86, 0.95);
+    color: #fff;
+}
+
+.herosection-layout {
+    padding: 80px 0px;
+    background: url(../images/header-background.webp) no-repeat center center;
+    background-size: cover;
+}
+
+.herosection-layout-subheading {
+width: max-content;   
+border-radius: 30px;
+padding: 6px 15px;
+border: 1px solid #E5E7EB;
+background: #FFF;
+color: #B61316;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 14px;
+font-style: normal;
+font-weight: 700;
+line-height: 20px; 
+letter-spacing: 1px;
+text-transform: uppercase;
+}
+
+.herosection-layout-heading {
+    width: 80%;
+color: #011E45;
+font-family: 'SegoeUI bold', sans-serif;
+font-size: 56px;
+font-style: normal;
+font-weight: 700;
+line-height: 66px;
+}
+
+.herosection-layout-para{
+padding: 10px 0px;
+color: #011E45;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 26px;
+font-style: italic;
+font-weight: 600;
+line-height: 36px; 
+padding-bottom: 30px;
+}
+.herosection-layout-paragraph {
+color: #23252A;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 16px;
+line-height: 26px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+padding-bottom: 50px;
+}
+.herosection-layouts-row{
+ width: 95%;  
+ padding: 30px 0px; 
+border-top: 1px solid #000;
+border-bottom: 1px solid #000;
+}
+
+.herosection-layout-row-card {
+    display: flex;
+    justify-content: start;
+    gap: 10px;
+    align-items: center;
+}
+
+.herosection-layout-row-card p {
+ color: #000;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 14px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;  
+padding-bottom: 0px;
+margin-bottom: 0px;
+}
+
+.requestcounselling {
+    border-radius: 12px;
+background: #B61316;
+padding: 18px 50px;
+color: #FFF;
+text-align: center;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 16px;
+font-style: normal;
+font-weight: 700;
+line-height: 22px;
+text-transform: uppercase;
+box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.10), 0 8px 10px -6px rgba(0, 0, 0, 0.10);
+}
+
+.requestcounselling:hover {
+border: solid 1px #B61316;
+color: #B61316;
+}
+.herosection-layout-form {
+border-radius: 24px;
+border: 1px solid #F3F4F6;
+background: #FFF;
+box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+padding: 0px 30px 30px 30px;
+align-items: center;
+justify-content: center;
+}
+
+.earlyadmissionbtn {
+    border-radius: 4px;
+background: #B61316;
+padding: 8px 20px;
+color: #FFF;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 10px;
+font-style: normal;
+font-weight: 700;
+line-height: 15px; 
+box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.10), 0 4px 6px -4px rgba(0, 0, 0, 0.10);
+}
+.herosection-layout-form-heading {
+    color: #011E45;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 20px;
+font-style: normal;
+font-weight: 600;
+line-height: 30px; 
+padding-top: 20px;
+text-align: center;
+}
+
+.whychoose-layoput-section {
+    padding: 80px 0px;
+    background: #011E45;
+}
+
+.whychoose-mainheading {
+    color: #FFF;
+text-align: center;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 40px;
+font-style: normal;
+font-weight: 600;
+line-height: 48px; 
+}
+
+.whychoose-card {
+border-radius: 0 12px 12px 0;
+border-left: 4px solid #B61316;
+background: #F9FAFB;
+padding: 18px 10px;
+display: flex;
+gap: 15px;
+align-items: center;
+}
+.whychoose-card p{
+color: #4B5563;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 22px; 
+margin-bottom: 0px;
+padding-bottom: 0px;
+}
+
+.mastersprogramme-layout-section {
+    padding: 80px 0px;
+}
+
+.mastersprogram-cards .card{
+    min-height: 760px;
+    border-radius: 24px;
+border: 2px solid #B61316;
+background: #FFF;
+    transition: all 0.3s ease;
+}
+
+.mastersprogram-cards .card-title {
+color: #011E45;
+font-family: 'SegoeUI bold', sans-serif;
+font-size: 18px;
+font-style: normal;
+font-weight: 700;
+line-height: 32px; 
+text-transform: uppercase;
+}
+
+.mastersprogram-cards .card-text {
+color: #454547;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 24px; 
+text-transform: capitalize;
+}
+
+.mastersprogram-cards .card-body {
+    padding: 25px!important;
+}
+
+.mastersprogram-cards ul{
+    list-style: none;
+    padding-left: 0px;
+}
+
+.mastersprogram-cards ul li{
+color: #4B5563;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: 22px;
+padding-bottom: 8px; 
+}
+
+.learnmorebtn {
+color: #B61316;
+font-family: 'SegoeUI bold', sans-serif;
+font-size: 18px;
+font-style: normal;
+font-weight: 700;
+line-height: 30px; 
+text-transform: uppercase;
+}
+
+.mastersprogram-cards .card:hover {
+    background-color: #011E45;
+    color: #fff;
+}
+.mastersprogram-cards .card:hover h5,
+.mastersprogram-cards .card:hover p,
+.mastersprogram-cards .card:hover li {
+    color: #fff;
+}
+
+
+
+.mastersprogram-sliders .owl-nav {
+    position: absolute;
+    top: -12%;
+    right: 60px;
+    transform: translateY(0%);
+    width: 100%;
+    display: flex;
+    justify-content: right;
+    pointer-events: none;
+}
+.mastersprogram-sliders .owl-prev {
+    margin-left: 0px !important;
+    border-radius: 83px;
+    border: 1px solid #6E6E6E;
+    background: rgba(255, 255, 255, 0.80);
+    box-shadow: 0 3.333px 5.833px 0 rgba(81, 246, 177, 0.30), 0 21.667px 22.833px 0 rgba(0, 102, 59, 0.15), 0 5px 10px 0 rgba(0, 102, 59, 0.12), 0 1.667px 4.167px 0 rgba(0, 102, 59, 0.10), 0 5px 9.25px 0 rgba(0, 102, 59, 0.05), 0 0.833px 0.833px 0 rgba(255, 255, 255, 0.40) inset;
+}
+.mastersprogram-sliders .owl-next {
+    margin-right: -60px !important;
+    border-radius: 83px;
+    border: 1px solid #6E6E6E;
+    background: rgba(255, 255, 255, 0.80);
+    box-shadow: 0 3.333px 5.833px 0 rgba(81, 246, 177, 0.30), 0 21.667px 22.833px 0 rgba(0, 102, 59, 0.15), 0 5px 10px 0 rgba(0, 102, 59, 0.12), 0 1.667px 4.167px 0 rgba(0, 102, 59, 0.10), 0 5px 9.25px 0 rgba(0, 102, 59, 0.05), 0 0.833px 0.833px 0 rgba(255, 255, 255, 0.40) inset;
+}
+.mastersprogram-sliders .owl-nav button {
+    pointer-events: all;
+    background: #000;
+    color: #6E6E6E;
+    border-radius: 50% !important;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.7;
+    transition: 0.3s ease;
+}
+.mastersprogram-sliders .owl-nav button:hover {
+    background: #B61316 !important;
+    opacity: 1;
+}
+.mastersprogram-sliders .owl-nav i {
+    font-size: 18px;
+}
+.online-who-layout {
+    padding: 80px 0px;
+    background: #011E45;
+}
+.online-who-layout-cards {
+border-radius: 30px;
+padding: 50px 30px;
+background: #FFF;
+box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+
+.online-who-layout-cards-title {
+color: #000;
+font-family: 'SegoeUI bold', sans-serif;
+font-size: 20px;
+font-style: normal;
+font-weight: 700;
+line-height: 28px; 
+}
+
+.online-who-layout-list {
+    list-style: none;
+    padding-left: 0px;
+    margin-left: 0px;
+}
+
+.online-who-layout-list li{
+color: #000000;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 16px;
+font-style: normal;
+text-transform: capitalize;
+font-weight: 500;
+line-height: 26px;
+padding-bottom: 18px;
+gap: 10px;
+display: flex;
+align-items: baseline;
+}
+
+.institutional-affiliations-section {
+    padding: 80px 0px;
+    background-color: #fff;
+}
+
+.institutional-affiliations-card {
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid rgba(0, 0, 0, 0.10);
+    background: #FFF;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    min-height: 130px;
+    gap: 10px;
+}
+
+.institutional-affiliations-card p{
+color: #000;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 15px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+
+.student-stories-layout {
+    padding: 80px 0px;
+    background: #011E45;
+}
+
+
+
+.story-card {
+    border-radius: 24px;
+border: 1px solid #F3F4F6;
+background: #F9FAFB;
+  padding: 20px 35px 35px 35px;
+  height: 100%;
+  position: relative;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.quote-icon {
+  font-size: 50px;
+  color: #1F2937;
+}
+
+.story-card p {
+color: #4B5563 !important;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 14px;
+font-style: italic;
+font-weight: 400;
+line-height: 24px; 
+  margin-bottom: 40px;
+}
+
+.story-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  background: #c4122f;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.story-footer h6 {
+color: #011E45;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 14px;
+font-style: normal;
+font-weight: 700;
+line-height: 16px; 
+text-transform: uppercase;
+margin: 0px;
+}
+
+.story-footer span {
+ color: #9CA3AF;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 12px;
+font-style: normal;
+font-weight: 400;
+line-height: 15px; 
+}
+
+.footerlayout {
+    padding: 80px 0px;
+    background: #000;
+}
+
+.footerlayout-logo-contant h2{
+    color: #FFF;
+font-family: 'SegoeUI bold', sans-serif;
+font-size: 24px;
+font-style: normal;
+font-weight: 700;
+line-height: 32px; 
+text-transform: uppercase;
+}
+
+.footerlayout-logo-subcontant {
+    color: #FFF;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 15px;
+font-style: italic;
+font-weight: 400;
+line-height: 24px; 
+}
+
+.footerlayout-contant-subheading {
+    color: #FFF;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 15px;
+font-style: normal;
+font-weight: 600;
+line-height: 20px; 
+text-transform: uppercase;
+}
+
+.footerlayoutrow {
+    padding-bottom: 70px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.footerlayout-copyright {
+    color: #FFF;
+text-align: center;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 12px;
+font-style: normal;
+font-weight: 700;
+line-height: 16px; 
+letter-spacing: 2.5px;
+text-transform: uppercase;
+padding: 20px 0px;
+}
+
+
+.footerlayout-copyrights {
+    color: #FFF;
+text-align: center;
+font-family: 'SegoeUI regular', sans-serif;
+font-size: 12px;
+font-style: normal;
+font-weight: 700;
+line-height: 16px; 
+letter-spacing: 2.5px;
+text-transform: uppercase;
+padding: 20px 0px;
+}

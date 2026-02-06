@@ -1,0 +1,116 @@
+@media screen and (min-width: 200px) and (max-width: 768px) {
+.footerlayout {
+    padding: 30px 10px;
+}
+
+.footerlayout-logo-contant h2 {
+    font-size: 18px;
+}
+
+.footerlayoutrow {
+    padding-bottom: 25px;
+}
+.footerlayout-copyright{
+    font-size: 11px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    padding: 10px 0px;
+}
+.footerlayout-copyrights{
+    font-size: 11px;
+    line-height: 18px;
+    letter-spacing: 0px;
+    padding: 10px 0px;
+}
+.story-footer h6 {
+    font-size: 14px;
+    line-height: 18px;
+}
+.story-card {
+    height: 355px;
+}
+.student-stories-layout {
+    padding: 30px 0px;
+}
+.whychoose-mainheading
+{
+    font-size: 25px;
+    line-height: 36px;
+}
+.institutional-affiliations-section {
+    padding: 30px 10px; 
+}
+.herosection-layout-paragraph{
+    padding-bottom: 15px;
+    font-weight: 400;
+}
+
+.institutional-affiliations-card{
+    padding: 20px;
+    min-height:120px;
+    margin-bottom: 30px;
+}
+.institutional-affiliations-card p {
+   margin-bottom: 0px;
+   line-height: 26px;
+}
+.online-who-layout {
+    padding: 30px 5px;
+}
+.online-who-layout-cards {
+    border-radius: 10px;
+    padding: 20px 15px;
+}
+.online-who-layout-list li {
+    font-size: 14px;
+}
+
+.mastersprogram-cards .card{
+    min-height: 800px;
+}
+
+.mastersprogram-sliders .owl-nav {
+    display: none !important;
+}
+.mastersprogramme-layout-section {
+    padding: 30px 5px;
+}
+.whychoose-layoput-section {
+    padding: 30px 5px;
+}
+.herosection-layout {
+    background-position: left;
+}
+.herosection-layout {
+    padding: 40px 5px;
+}
+ .herosection-layout-heading {
+    width: 100%;
+    font-size: 28px;
+    line-height: 40px;
+ }
+ .herosection-layout-para {
+    font-size: 18px !important;
+    line-height: 28px !important;
+    padding-bottom: 10px;
+ }
+
+ .herosection-layouts-row {
+    width: 100%;
+    padding: 15px 0px;
+ }
+ .herosection-layout-row-card{
+    padding-bottom: 15px;
+ }
+
+ .requestcounselling {
+    width: 100%;
+    padding: 12px 30px;
+    font-size: 13px;
+    line-height: 20px;
+
+ }
+ .talkAdmissionbtn {
+    display: none;
+ }
+}
